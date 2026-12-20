@@ -1,0 +1,837 @@
+{
+  "BossScenes": [
+    {
+      "SceneName": "Belltown_Room_Spare",
+      "PosX": 25.38,
+      "PosY": 7.6,
+      "PosZ": 0.0,
+      "BossName": "补给：钟居"
+    },
+    {
+      "SceneName": "Aqueduct_05",
+      "PosX": 120.71,
+      "PosY": 9.57,
+      "PosZ": 0.0,
+      "BossName": "补给：跳蚤酒"
+    },
+    {
+      "SceneName": "Crawl_08",
+      "PosX": 53.13,
+      "PosY": 8.6,
+      "PosZ": 0.0,
+      "BossName": "补给：储液针管"
+    },
+    {
+      "SceneName": "Bay_Island_Basement",
+      "PosX": 262.85,
+      "PosY": 120.6,
+      "PosZ": 0.0,
+      "BossName": "补给：生命血"
+    },
+    {
+      "SceneName": "Slab_20",
+      "PosX": 32.8,
+      "PosY": 9.6,
+      "PosZ": 0.0,
+      "BossName": "补给：？诅咒-畸咒"
+    },
+    {
+      "SceneName": "Slab_20",
+      "PosX": 32.8,
+      "PosY": 9.6,
+      "PosZ": 0.0,
+      "BossName": "补给：？诅咒-无用之人"
+    },
+    {
+      "SceneName": "Tut_03",
+      "PosX": 69.11,
+      "PosY": 17.57,
+      "PosZ": 0.0,
+      "BossName": "BOSS：苔藓之母"
+    },
+    {
+      "SceneName": "Weave_03",
+      "PosX": 22.47,
+      "PosY": 20.7,
+      "PosZ": 0.0,
+      "BossName": "BOSS：织巢苔藓之母"
+    },
+    {
+      "SceneName": "Tut_02",
+      "PosX": 133.4,
+      "PosY": 31.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：深渊苔藓之母"
+    },
+    {
+      "SceneName": "Bone_05",
+      "PosX": 71.08,
+      "PosY": 3.57,
+      "PosZ": 0.0,
+      "BossName": "BOSS：钟道兽"
+    },
+    {
+      "SceneName": "Bellway_Centipede_Arena",
+      "PosX": 133.24,
+      "PosY": 7.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：噬钟者"
+    },
+    {
+      "SceneName": "Bone_15",
+      "PosX": 81.75,
+      "PosY": 14.57,
+      "PosZ": 0.0,
+      "BossName": "BOSS：骸骨暴君"
+    },
+    {
+      "SceneName": "Bone_East_12",
+      "PosX": 82.84,
+      "PosY": 7.57,
+      "PosZ": 0.0,
+      "BossName": "BOSS：深坞蕾丝"
+    },
+    {
+      "SceneName": "Song_Tower_01",
+      "PosX": 40.1,
+      "PosY": 100.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：终界蕾丝"
+    },
+    {
+      "SceneName": "Bone_East_08",
+      "PosX": 80.41,
+      "PosY": 12.0,
+      "PosZ": 0.0,
+      "BossName": "BOSS：第四圣咏团"
+    },
+    {
+      "SceneName": "Dock_09",
+      "PosX": 50.18,
+      "PosY": 7.7,
+      "PosZ": 0.0,
+      "BossName": "BOSS：监工兄弟"
+    },
+    {
+      "SceneName": "Greymoor_08",
+      "PosX": 50.1,
+      "PosY": 4.7,
+      "PosZ": 0.0,
+      "BossName": "BOSS：荒沼翼主"
+    },
+    {
+      "SceneName": "Ant_19",
+      "PosX": 64.3,
+      "PosY": 34.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：教堂兽蝇"
+    },
+    {
+      "SceneName": "Bone_East_08",
+      "PosX": 88.6,
+      "PosY": 12.1,
+      "PosZ": 0.0,
+      "BossName": "BOSS：远野兽蝇"
+    },
+    {
+      "SceneName": "Shellwood_18",
+      "PosX": 55.5,
+      "PosY": 8.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：碎裂者姊妹"
+    },
+    {
+      "SceneName": "Belltown_Shrine",
+      "PosX": 52.0,
+      "PosY": 27.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：黑寡妇"
+    },
+    {
+      "SceneName": "Coral_11",
+      "PosX": 69.54,
+      "PosY": 14.57,
+      "PosZ": 0.0,
+      "BossName": "BOSS：巨型螺蝇"
+    },
+    {
+      "SceneName": "Coral_27",
+      "PosX": 33.67,
+      "PosY": 33.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：狂暴螺蝇"
+    },
+    {
+      "SceneName": "Coral_Judge_Arena",
+      "PosX": 14.7,
+      "PosY": 24.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：末代裁决者"
+    },
+    {
+      "SceneName": "Organ_01",
+      "PosX": 95.7,
+      "PosY": 104.7,
+      "PosZ": 0.0,
+      "BossName": "BOSS：幽影"
+    },
+    {
+      "SceneName": "Belltown_08",
+      "PosX": 75.0,
+      "PosY": 11.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：火灵神父"
+    },
+    {
+      "SceneName": "Dust_Chef",
+      "PosX": 32.42,
+      "PosY": 35.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：失格大厨"
+    },
+    {
+      "SceneName": "Dust_Chef",
+      "PosX": 32.42,
+      "PosY": 35.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：失格大厨（无小怪）"
+    },
+    {
+      "SceneName": "Cog_Dancers",
+      "PosX": 38.96,
+      "PosY": 4.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：机枢舞者"
+    },
+    {
+      "SceneName": "Hang_17b",
+      "PosX": 33.43,
+      "PosY": 4.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：次席戍卫"
+    },
+    {
+      "SceneName": "Ward_02",
+      "PosX": 50.37,
+      "PosY": 6.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：残渊缚魂"
+    },
+    {
+      "SceneName": "Library_13",
+      "PosX": 69.34,
+      "PosY": 14.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：特罗比奥"
+    },
+    {
+      "SceneName": "Library_13",
+      "PosX": 69.34,
+      "PosY": 14.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：苦痛的特罗比奥"
+    },
+    {
+      "SceneName": "Slab_10b",
+      "PosX": 34.81,
+      "PosY": 9.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：原罪者"
+    },
+    {
+      "SceneName": "Slab_16b",
+      "PosX": 50.64,
+      "PosY": 5.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：育母"
+    },
+    {
+      "SceneName": "Slab_16b",
+      "PosX": 50.64,
+      "PosY": 5.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：育母（无小怪）"
+    },
+    {
+      "SceneName": "Bone_Steel_Servant",
+      "PosX": 37.1,
+      "PosY": 4.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：虚面救世主"
+    },
+    {
+      "SceneName": "Library_09",
+      "PosX": 67.85,
+      "PosY": 15.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：加蒙德"
+    },
+    {
+      "SceneName": "Coral_33",
+      "PosX": 33.04,
+      "PosY": 61.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：失心加蒙德"
+    },
+    {
+      "SceneName": "Greymoor_08",
+      "PosX": 32.6,
+      "PosY": 4.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：沙克拉"
+    },
+    {
+      "SceneName": "Coral_29",
+      "PosX": 179.1,
+      "PosY": 24.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：伏特维姆"
+    },
+    {
+      "SceneName": "Shadow_18",
+      "PosX": 75.86,
+      "PosY": 15.62,
+      "PosZ": 0.0,
+      "BossName": "BOSS：伟大的格洛"
+    },
+    {
+      "SceneName": "Shadow_18",
+      "PosX": 75.86,
+      "PosY": 15.62,
+      "PosZ": 0.0,
+      "BossName": "BOSS：伟大的格洛（无小怪）"
+    },
+    {
+      "SceneName": "Cradle_03",
+      "PosX": 37.06,
+      "PosY": 133.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：苍白之母"
+    },
+    {
+      "SceneName": "Peak_07",
+      "PosX": 34.35,
+      "PosY": 88.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：针姬"
+    },
+    {
+      "SceneName": "Bone_East_18b",
+      "PosX": 170.3,
+      "PosY": 6.4,
+      "PosZ": 0.0,
+      "BossName": "BOSS：被放逐的格尔"
+    },
+    {
+      "SceneName": "Crawl_10",
+      "PosX": 30.2,
+      "PosY": 7.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：生质异化的赞戈"
+    },
+    {
+      "SceneName": "Room_CrowCourt_02",
+      "PosX": 33.3,
+      "PosY": 21.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：鸦虫教父"
+    },
+    {
+      "SceneName": "Room_CrowCourt_02",
+      "PosX": 33.3,
+      "PosY": 21.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：鸦虫教父（无小怪）"
+    },
+    {
+      "SceneName": "Clover_19",
+      "PosX": 38.24,
+      "PosY": 21.7,
+      "PosZ": 0.0,
+      "BossName": "BOSS：苍白苜鹿"
+    },
+    {
+      "SceneName": "Coral_39",
+      "PosX": 128.4,
+      "PosY": 7.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：边境守望者"
+    },
+    {
+      "SceneName": "Shellwood_22",
+      "PosX": 115.25,
+      "PosY": 6.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：守护者赛斯"
+    },
+    {
+      "SceneName": "Shellwood_11b_Memory",
+      "PosX": 18.23,
+      "PosY": 110.1,
+      "PosZ": 0.0,
+      "BossName": "BOSS：尼莱斯"
+    },
+    {
+      "SceneName": "Clover_10",
+      "PosX": 92.84,
+      "PosY": 37.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：三叶草舞者"
+    },
+    {
+      "SceneName": "Memory_Coral_Tower",
+      "PosX": 54.48,
+      "PosY": 552.2,
+      "PosZ": 0.0,
+      "BossName": "BOSS：壳王卡汗"
+    },
+    {
+      "SceneName": "Memory_Ant_Queen",
+      "PosX": 147.65,
+      "PosY": 20.2,
+      "PosZ": 0.0,
+      "BossName": "BOSS：卡梅莉塔"
+    },
+    {
+      "SceneName": "Memory_Ant_Queen",
+      "PosX": 147.65,
+      "PosY": 20.2,
+      "PosZ": 0.0,
+      "BossName": "BOSS：卡梅莉塔（无小怪）"
+    },
+    {
+      "SceneName": "Abyss_Cocoon",
+      "PosX": 28.8,
+      "PosY": 6.4,
+      "PosZ": 0.0,
+      "BossName": "BOSS：失心蕾丝"
+    },
+    {
+      "SceneName": "Bay_Island_Basement",
+      "PosX": 313.2,
+      "PosY": 100.2,
+      "PosZ": 0.0,
+      "BossName": "BOSS：生质格拉斯"
+    },
+    {
+      "SceneName": "Bay_Island_Pillars",
+      "PosX": 100.22,
+      "PosY": 176.2,
+      "PosZ": 0.0,
+      "BossName": "BOSS：贪食者阿伯沙姆"
+    },
+    {
+      "SceneName": "Bay_Cave_11",
+      "PosX": 174.66,
+      "PosY": 52.7,
+      "PosZ": 0.0,
+      "BossName": "BOSS：恐怖之爪"
+    },
+    {
+      "SceneName": "Bay_Cave_11",
+      "PosX": 174.66,
+      "PosY": 52.7,
+      "PosZ": 0.0,
+      "BossName": "BOSS：恐怖之爪（无小怪）"
+    },
+    {
+      "SceneName": "Bay_Treasure_Island",
+      "PosX": 284.3,
+      "PosY": 56.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：蓝血船长"
+    },
+    {
+      "SceneName": "Bay_Cave_10",
+      "PosX": 49.56,
+      "PosY": 12.6,
+      "PosZ": 0.0,
+      "BossName": "BOSS：生质迪娅"
+    },
+    {
+      "SceneName": "Bone_01",
+      "PosX": 91.31,
+      "PosY": 50.57,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：骸骨洞窟的野兽"
+    },
+    {
+      "SceneName": "Bone_18",
+      "PosX": 24.23,
+      "PosY": 21.57,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：骸骨洞窟的漫游者"
+    },
+    {
+      "SceneName": "Chapel_Wanderer",
+      "PosX": 53.63,
+      "PosY": 81.57,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：漫游者教堂"
+    },
+    {
+      "SceneName": "Room_Forge",
+      "PosX": 57.42,
+      "PosY": 7.57,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：铁匠前的矿工"
+    },
+    {
+      "SceneName": "Ant_05b",
+      "PosX": 61.37,
+      "PosY": 7.57,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：疾风步前的蚂蚁"
+    },
+    {
+      "SceneName": "Dock_03c",
+      "PosX": 27.1,
+      "PosY": 36.7,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：深坞深处"
+    },
+    {
+      "SceneName": "Room_CrowCourt",
+      "PosX": 47.07,
+      "PosY": 43.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：灰沼鸦虫"
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "PosX": 36.14,
+      "PosY": 11.57,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：收割者初见"
+    },
+    {
+      "SceneName": "Greymoor_04",
+      "PosX": 36.14,
+      "PosY": 11.57,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：深渊灰沼"
+    },
+    {
+      "SceneName": "Greymoor_20c",
+      "PosX": 46.15,
+      "PosY": 32.57,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：收割者教堂"
+    },
+    {
+      "SceneName": "Ant_04_mid",
+      "PosX": 183.6,
+      "PosY": 12.7,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：猎者小径"
+    },
+    {
+      "SceneName": "Ant_04_mid",
+      "PosX": 183.6,
+      "PosY": 12.7,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：深渊小径"
+    },
+    {
+      "SceneName": "Ant_21",
+      "PosX": 81.38,
+      "PosY": 74.7,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：猎者小径上方"
+    },
+    {
+      "SceneName": "Shellwood_01b",
+      "PosX": 29.11,
+      "PosY": 3.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：甲木林初见"
+    },
+    {
+      "SceneName": "Under_07",
+      "PosX": 53.9,
+      "PosY": 7.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：圣堡工厂连接"
+    },
+    {
+      "SceneName": "Under_10",
+      "PosX": 55.43,
+      "PosY": 5.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：圣堡工厂下层"
+    },
+    {
+      "SceneName": "Song_04",
+      "PosX": 74.33,
+      "PosY": 3.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：圣咏殿下层"
+    },
+    {
+      "SceneName": "Under_18",
+      "PosX": 108.89,
+      "PosY": 37.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：飞针初获"
+    },
+    {
+      "SceneName": "Cog_05",
+      "PosX": 58,
+      "PosY": 18.5,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：机枢核心"
+    },
+    {
+      "SceneName": "Library_02",
+      "PosX": 66.0,
+      "PosY": 32.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：初入书库"
+    },
+    {
+      "SceneName": "Library_02",
+      "PosX": 70.0,
+      "PosY": 32.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：深渊书库"
+    },
+    {
+      "SceneName": "Slab_23",
+      "PosX": 98,
+      "PosY": 9.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：牢狱陷阱"
+    },
+    {
+      "SceneName": "Slab_16",
+      "PosX": 25.34,
+      "PosY": 31.62,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：监狱突袭"
+    },
+    {
+      "SceneName": "Arborium_11",
+      "PosX": 114.51,
+      "PosY": 11.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：忆腐连廊"
+    },
+    {
+      "SceneName": "Hang_04",
+      "PosX": 44.8,
+      "PosY": 4.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：高庭连战-助战丝偶"
+    },
+    {
+      "SceneName": "Hang_04",
+      "PosX": 44.8,
+      "PosY": 4.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：高庭连战-丝偶已毁"
+    },
+    {
+      "SceneName": "Ward_09",
+      "PosX": 49.7,
+      "PosY": 4.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：白愈厅"
+    },
+    {
+      "SceneName": "Cog_10_Destroyed",
+      "PosX": 15.7,
+      "PosY": 80,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：破碎摇篮"
+    },
+    {
+      "SceneName": "Shellgrave",
+      "PosX": 70.0,
+      "PosY": 10.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：拯救针匠"
+    },
+    {
+      "SceneName": "Clover_04b",
+      "PosX": 23.1,
+      "PosY": 17.36,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：失落翠庭"
+    },
+    {
+      "SceneName": "Bay_Raft",
+      "PosX": 358.45,
+      "PosY": 12.2,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：漂流者木筏"
+    },
+    {
+      "SceneName": "Bay_Fort_04",
+      "PosX": 30.26,
+      "PosY": 5.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：劫掠者堡垒"
+    },
+    {
+      "SceneName": "Bay_Fort_08",
+      "PosX": 57.9,
+      "PosY": 4.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：远航者初获"
+    },
+    {
+      "SceneName": "Bay_01",
+      "PosX": 106.01,
+      "PosY": 12.2,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：纺络湾遇袭"
+    },
+    {
+      "SceneName": "Bay_Fort_12",
+      "PosX": 35.33,
+      "PosY": 54.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：老虫子快说"
+    },
+    {
+      "SceneName": "Bay_Armada",
+      "PosX": 63.66,
+      "PosY": 12.2,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：无畏海战"
+    },
+    {
+      "SceneName": "Bay_Ship_06",
+      "PosX": 302.78,
+      "PosY": 78.2,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：无畏号酒馆"
+    },
+    {
+      "SceneName": "Bay_Ship_08",
+      "PosX": 104.2,
+      "PosY": 68.6,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：引擎室"
+    },
+    {
+      "SceneName": "Bay_Island_Test",
+      "PosX": 697.5,
+      "PosY": 12.2,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：尖礁滩"
+    },
+    {
+      "SceneName": "Memory_Coral_Tower",
+      "PosX": 25.12,
+      "PosY": 257.2,
+      "PosZ": 0.0,
+      "BossName": "遭遇战：珊瑚尖塔"
+    },
+    {
+      "SceneName": "Bone_East_LavaChallenge",
+      "PosX": 14.22,
+      "PosY": 9.68,
+      "PosZ": 0.0,
+      "BossName": "遭遇战-挑战：原野熔岩洞"
+    },
+    {
+      "SceneName": "Dust_05",
+      "PosX": 4.41,
+      "PosY": 22.6,
+      "PosZ": 0.0,
+      "BossName": "挑战：走出迷障"
+    },
+    {
+      "SceneName": "Cog_04",
+      "PosX": 8.0,
+      "PosY": 138.6,
+      "PosZ": 0.0,
+      "BossName": "挑战：机枢核心"
+    },
+    {
+      "SceneName": "Cog_08",
+      "PosX": 12.67,
+      "PosY": 8.54,
+      "PosZ": 0.0,
+      "BossName": "挑战：机枢核心上层"
+    },
+    {
+      "SceneName": "Cog_07",
+      "PosX": 35.42,
+      "PosY": 44.56,
+      "PosZ": 0.0,
+      "BossName": "挑战：机枢下层"
+    },
+    {
+      "SceneName": "Peak_01",
+      "PosX": 8.77,
+      "PosY": 90.0,
+      "PosZ": 0.0,
+      "BossName": "挑战：雪灵山"
+    },
+    {
+      "SceneName": "Abyss_09",
+      "PosX": 24.77,
+      "PosY": 6.6,
+      "PosZ": 0.0,
+      "BossName": "挑战：逃离深渊"
+    },
+    {
+      "SceneName": "Belltown",
+      "PosX": 50.04,
+      "PosY": 22.6,
+      "PosZ": 0.0,
+      "BossName": "挑战：送肉"
+    },
+    {
+      "SceneName": "Cradle_Destroyed_Challenge_01",
+      "PosX": 22.35,
+      "PosY": 5.6,
+      "PosZ": 0.0,
+      "BossName": "挑战：无名镇"
+    },
+    {
+      "SceneName": "Clover_01b",
+      "PosX": 170.2,
+      "PosY": 8.6,
+      "PosZ": 0.0,
+      "BossName": "挑战：翠庭"
+    },
+    {
+      "SceneName": "Bay_Ship_01",
+      "PosX": 361.23,
+      "PosY": 120.7,
+      "PosZ": 0.0,
+      "BossName": "挑战：无畏号"
+    },
+    {
+      "SceneName": "Bay_01",
+      "PosX": 153.1,
+      "PosY": 9.58,
+      "PosZ": 0.0,
+      "BossName": "挑战：捕鳞达人"
+    },
+    {
+      "SceneName": "Aqueduct_05",
+      "PosX": 149.41,
+      "PosY": 11.0,
+      "PosZ": 0.0,
+      "BossName": "挑战：跳蚤三项"
+    },
+    {
+      "SceneName": "Sprintmaster_Cave",
+      "PosX": 60.2,
+      "PosY": 8.6,
+      "PosZ": 0.0,
+      "BossName": "挑战：纺络竞速冠军"
+    },
+    {
+      "SceneName": "Bone_12",
+      "PosX": 17.78,
+      "PosY": 4.92,
+      "PosZ": 0.0,
+      "BossName": "挑战：打靶子"
+    }
+  ]
+}
